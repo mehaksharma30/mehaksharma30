@@ -402,22 +402,6 @@ and anomaly detection in market data.
   orchestration concepts.
 - Focused on real-time analytics and structured data storage.
 
----
-
-### 📈 Healthcare Analytics Dashboard
-
-`HTML` `CSS` `JavaScript` `Chart.js`
-
-**February 2026**
-
-An interactive dashboard designed to present healthcare-related
-information through accessible data visualizations.
-
-- Developed responsive dashboard interfaces using HTML,
-  CSS, and JavaScript.
-- Created interactive charts and visualizations using Chart.js.
-- Focused on intuitive presentation, usability,
-  and clear communication of data.
 
 ---
 
@@ -523,31 +507,37 @@ Guru Gobind Singh Indraprastha University, New Delhi, India
 
 ---
 
-## 📊 GitHub Statistics
+
+## 📊 Engineering Impact
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mehaksharma30&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehaksharma30&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=mehaksharma30&theme=tokyonight&hide_border=true" />
+| 🚀 Production Engineering | ⚡ Performance | 🧠 Machine Learning | 🎓 Mentorship |
+|:---:|:---:|:---:|:---:|
+| End-to-End Platform Ownership | 87% Lower Dispatch Latency | 60% Model Size Reduction | 130+ Students Mentored |
 
 </div>
 
----
+### 🔒 Beyond Public Repositories
 
-## 📈 Contribution Activity
+Much of my current engineering work involves proprietary
+production systems and private company repositories.
 
-<div align="center">
+My public repositories represent my personal projects,
+academic research, and independent technical explorations,
+rather than the full scope of my professional contributions.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mehaksharma30&theme=tokyo-night&hide_border=true&area=true" />
+**My professional work includes:**
 
-</div>
+- Production-grade full-stack applications
+- Backend architecture and distributed workflows
+- AI agents and MCP server development
+- Financial transaction and payment infrastructure
+- Cloud infrastructure and production deployments
+- Database architecture and system integrations
+- Security, reliability, and performance optimization
+
+
 
 ---
 
@@ -566,7 +556,7 @@ founders, and people building meaningful technology.
 
 [![Gmail](https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mehak.sharma.300427@gmail.com)
 
-📍 **St. Louis, Missouri, USA**
+
 
 ---
 
