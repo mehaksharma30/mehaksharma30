@@ -12,7 +12,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mehaksharma30&style=flat-square&color=6366f1&label=Profile+Views)
 
-📍 St. Louis, Missouri, USA
+
 
 </div>
 
